@@ -10,7 +10,7 @@ Memprediksi **State of Health (SoH) baterai** dari karakteristik sesi pengisian 
 - Isi: sesi pengisian dan tukar baterai dari 6 model motor (Smoot Zuzu 32,3%, Polytron Fox-R 24,2%, Alva Cervo 14,8%, Gesits Raya G1 13,9%, Viar Q1 7,5%, United TX3000 7,4%), 38 provinsi, 4 jenis infrastruktur (SPBKLU tukar baterai 41,6%, SPKLU publik 27,9%, depot armada 18,9%, *home charging* 11,6%), 4 segmen pengguna.
 - Target: `battery_health_soh_pct`, rentang 84,5 sampai 99,4 (rata-rata 93,55, simpangan baku 2,88).
 
-## Kejujuran dataset (baca sebelum memakai angka apa pun di sini)
+## Catatan tentang dataset
 
 Menurut halaman datasetnya sendiri, kolom-kolom turunan dataset ini, termasuk SoH, dihasilkan oleh *pipeline* anotasi AI (pekerja Gemini, penilai Claude, *denoising* Cleanlab), bukan diukur dari BMS motor sungguhan. Ini *benchmark* yang disusun untuk riset, bukan catatan operasional PLN atau operator SPKLU. Seluruh hasil di bawah harus dibaca dengan bingkai itu: project ini menunjukkan cara mengaudit dataset seperti ini, bukan cara memprediksi baterai asli.
 
